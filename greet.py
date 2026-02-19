@@ -1,4 +1,6 @@
-def greet(name):
+"""Simple script that generates friendly greeting messages."""
+
+def greet(name: str) -> str:
     return f"Hello, {name}! Great to see you."
 
 
